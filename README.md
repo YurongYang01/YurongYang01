@@ -1,21 +1,21 @@
-# Hi, I’m Yurong 👋
+# Yurong Yang
 
-**Applied AI · Knowledge systems · Agent engineering**
+**Applied AI & Systems Engineering**
 
-I’m interested in the full path from model capabilities to useful, reliable software. I use this GitHub to organize experiments, reusable tools, and lessons learned while building with AI.
+I work across model capabilities, system architecture, and the practical adoption of AI. My focus is turning emerging research into reliable, economically useful systems.
 
-## Selected repositories
+## Research & engineering interests
 
-| Project | Focus |
-| --- | --- |
-| [Ontology](https://github.com/YurongYang01/Ontology) | Python knowledge-graph management, schema definitions, append-only JSONL storage, CLI and visualization |
-| [RiskControl](https://github.com/YurongYang01/RiskControl) | Python project for exploring risk-control workflows |
-| [Bert_CNN_Classification](https://github.com/YurongYang01/Bert_CNN_Classification) | Earlier NLP and text-classification experiments |
+| Area | Questions I investigate |
+|---|---|
+| Model intelligence & inference | Representation learning, reasoning architectures, and the trade-offs between quality, latency and compute |
+| Agent systems | Durable execution, tool use, evaluation, recovery, and orchestration under realistic constraints |
+| Applied AI | Knowledge representation, data quality, workflow design, and measurable business outcomes |
 
-## Areas of exploration
+## Selected work
 
-- Agent reliability: tool use, state management, evaluation, and recovery.
-- Knowledge representation: entities, relationships, and structured context.
-- Applied machine learning: prototypes, reproducible experiments, and practical workflows.
+- **[Ontology](https://github.com/YurongYang01/Ontology)** — a schema-aware knowledge graph workbench with JSONL operation replay, CLI validation, typed relationships, and reproducible regression tests.
 
-> A useful experiment is one that someone else can reproduce.
+I maintain ongoing experiments and earlier research in the repository collection. I aim to publish work with a clear technical question, an inspectable implementation, reproducible evidence, and honest limitations.
+
+> Build systems that make model intelligence useful, measurable, and trustworthy.
